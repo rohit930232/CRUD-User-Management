@@ -41,7 +41,7 @@ public class RegisterServlet extends HttpServlet {
 		String name=request.getParameter("name");
 		String email=request.getParameter("email");
 		String address=request.getParameter("address");
-		boolean b=Register.getRegister(id, name, email, password);
+		boolean b=Register.getRegister(id, name, email, password,address);
 		if(b) {
 		RequestDispatcher rd=request.getRequestDispatcher("jsp/login.jsp");
 		rd.forward(request, response);;

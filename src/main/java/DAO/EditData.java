@@ -8,7 +8,7 @@ public class EditData {
 	public static ResultSet getEditUser(int id){
 	    try {
 	    	Connection con=DBConnection.getConnection();
-	        String query ="SELECT id,name,email FROM  crud_user WHERE id=?";
+	        String query ="SELECT id,name,email,address FROM  crud_user WHERE id=?";
 	        PreparedStatement ps =con.prepareStatement(query);
 	        ps.setInt(1, id);
 	        ResultSet rs = ps.executeQuery();

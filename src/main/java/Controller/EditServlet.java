@@ -39,6 +39,8 @@ public class EditServlet extends HttpServlet {
 			            session.setAttribute("id", rs.getInt("id"));
 			            session.setAttribute("name",rs.getString("name"));
 			            session.setAttribute("email",rs.getString("email"));
+			            session.setAttribute("address",rs.getString("address"));
+			            
 			        }
 			        RequestDispatcher rd =request.getRequestDispatcher("jsp/edit.jsp");
 		        rd.forward(request, response);
@@ -52,7 +54,9 @@ public class EditServlet extends HttpServlet {
 		int id = Integer.parseInt(request.getParameter("id"));
 	        String name =request.getParameter("name");
 	        String email = request.getParameter("email");
-            boolean status =Update.updateUser(id, name, email);
+	        String address = request.getParameter("address");
+	        
+            boolean status =Update.updateUser(id, name, email,address);
 	        if(status){
 	        	response.sendRedirect(request.getContextPath() + "/jsp/dashboard.jsp");
 	        }

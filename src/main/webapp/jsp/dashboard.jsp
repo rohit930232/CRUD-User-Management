@@ -6,6 +6,7 @@
     String name = (String) session.getAttribute("name");
     Integer id  = (Integer) session.getAttribute("id");
     String email = (String) session.getAttribute("email");
+    String address = (String) session.getAttribute("address");
 
     if(name == null){
         response.sendRedirect("../login.jsp");
@@ -28,6 +29,7 @@
         <p><b>ID:</b> <%= id %></p>
         <p><b>Name:</b> <%= name %></p>
         <p><b>Email:</b> <%= email %></p>
+        <p><b>Address:</b> <%= address %></p>
     </div>
 
     <div class="btn-group">

@@ -36,6 +36,7 @@ public class LoginServlet extends HttpServlet {
 				session.setAttribute("id", rs.getInt("id"));
 				session.setAttribute("name", rs.getString("name"));
 				session.setAttribute("email", rs.getString("email"));
+				session.setAttribute("address", rs.getString("address"));
 				RequestDispatcher rd =request.getRequestDispatcher("jsp/dashboard.jsp");
 				rd.forward(request, response);
 			}

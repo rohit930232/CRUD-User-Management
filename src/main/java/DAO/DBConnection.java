@@ -1,7 +1,9 @@
 package DAO;
 
+import java.io.InputStream;
 import java.sql.Connection;
 import java.sql.DriverManager;
+import java.util.Properties;
 
 public class DBConnection {
 	public static Connection getConnection() {
@@ -9,6 +11,7 @@ public class DBConnection {
 			String url="jdbc:oracle:thin:@//localhost:1521/XE";
 			String password="tiger";
 			String userName="system";
+
 		 try {
 			 Class.forName(driver);
 				Connection con=DriverManager.getConnection(url,userName,password);

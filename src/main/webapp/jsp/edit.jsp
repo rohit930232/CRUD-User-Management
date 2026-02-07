@@ -4,6 +4,7 @@
     Integer id =(Integer) session.getAttribute("id");
     String name =(String) session.getAttribute("name");
     String email =(String) session.getAttribute("email");
+    String address =(String) session.getAttribute("address");
 %>
 
 <!DOCTYPE html>
@@ -24,6 +25,9 @@
         
         <label>Email</label>
         <input type="email" name="email" value="<%= email %>">
+        
+         <label>Email</label>
+        <input type="text" name="address" value="<%= address %>">
 
         <button type="submit">Update</button>
     </form>
