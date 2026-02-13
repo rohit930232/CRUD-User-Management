@@ -1,30 +1,51 @@
-<%@ page language="java" contentType="text/html; charset=UTF-8"
-    pageEncoding="UTF-8"%>
+<%@ page language="java"
+contentType="text/html; charset=UTF-8"
+pageEncoding="UTF-8"%>
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Login Page</title>
-    <link rel="stylesheet" href="<%= request.getContextPath() %>/css/login.css">
+<title>User Login</title>
+
+<link rel="stylesheet" href="<%= request.getContextPath() %>/css/login.css">
+
 </head>
 <body>
 
 <div class="container">
-    <h2>User Login</h2>
-    <form action="<%= request.getContextPath() %>/login" method="post">
-        
-        <label>ID</label>
-        <input type="number" name="id" placeholder="Enter ID" required>
+<h2>Login Account</h2>
 
-        <label>Password</label>
-        <input type="password" name="password" placeholder="Enter Password" required>
+<%
+String error=(String)request.getAttribute("error");
+if(error!=null){
+%>
 
-        <button type="submit">Login</button>
+<p class="error-msg"><%= error %></p>
 
-    </form>
-    <p>Don’t have an account?</p>
-    <a href="<%= request.getContextPath() %>/jsp/register.jsp">
-        <button class="register-btn">Register Here</button>
-    </a>
+<% } %>
+
+<form action="<%= request.getContextPath() %>/login" method="post">
+<label>Username</label>
+<input type="text" name="username" placeholder="Enter Username" required>
+
+<label>Password</label>
+<input type="password" name="password" placeholder="Enter Password" required>
+
+<label>Role</label>
+
+<select name="role" required>
+<option value="USER">USER</option>
+<option value="ADMIN">ADMIN</option>
+</select>
+
+<button type="submit">Login</button>
+</form>
+
+<p class="register-text">Don’t have an account?</p>
+
+<form action="<%= request.getContextPath() %>/jsp/register.jsp">
+<button type="submit" class="register-btn">Register Here</button>
+</form>
 
 </div>
 

@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    color: #333;
+    padding: 50px 20px;
+}
+
+.dashboard-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    padding: 40px;
+}
+
+.db-header h1 {
+    font-size: 2rem;
+    color: #1a202c;
+    text-align: center;
+    margin-bottom: 40px;
+    letter-spacing: -0.5px;
+}
+
+.section-title {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+    color: #4a5568;
+    border-left: 4px solid #4299e1;
+    padding-left: 15px;
+}
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+}
+
+.styled-table th {
+    background-color: #edf2f7;
+    padding: 15px;
+    text-align: left;
+    color: #718096;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.styled-table td {
+    padding: 15px;
+    border-bottom: 1px solid #f7fafc;
+}
+
+.badge-role {
+    background: #ebf8ff;
+    color: #3182ce;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none !important; 
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background-color: #fc8181;
+    color: white !important;
+}
+.delete-btn:hover {
+    background-color: #e53e3e;
+    transform: translateY(-2px);
+}
+
+.edit-btn {
+    background-color: #68d391;
+    color: white !important;
+}
+.edit-btn:hover {
+    background-color: #38a169;
+}
+
+.logout-btn {
+    background-color: #2d3748;
+    color: white !important;
+}
+.logout-btn:hover {
+    background-color: #1a202c;
+}
+
+.profile-card-ui {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.detail-row {
+    margin-bottom: 15px;
+    display: flex;
+}
+
+.detail-row .label {
+    font-weight: 600;
+    color: #718096;
+    width: 120px;
+}
+
+.detail-row .value {
+    color: #2d3748;
+}
+
+.profile-actions {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.error-msg {
+    color: #e53e3e;
+    font-style: italic;
+}
